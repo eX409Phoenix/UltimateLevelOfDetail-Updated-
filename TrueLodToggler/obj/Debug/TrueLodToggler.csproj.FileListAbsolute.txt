@@ -1,0 +1,11 @@
+D:\Utilisateurs\maxen\Downloads\UltimateLevelOfDetail\TrueLodToggler\obj\Debug\TrueLodToggler.csproj.AssemblyReference.cache
+D:\Utilisateurs\maxen\Downloads\UltimateLevelOfDetail\TrueLodToggler\obj\Debug\TrueLodToggler.csproj.CoreCompileInputs.cache
+D:\Utilisateurs\maxen\Downloads\UltimateLevelOfDetail\TrueLodToggler\bin\Debug\TrueLodToggler.dll
+D:\Utilisateurs\maxen\Downloads\UltimateLevelOfDetail\TrueLodToggler\bin\Debug\TrueLodToggler.pdb
+D:\Utilisateurs\maxen\Downloads\UltimateLevelOfDetail\TrueLodToggler\bin\Debug\Assembly-CSharp.dll
+D:\Utilisateurs\maxen\Downloads\UltimateLevelOfDetail\TrueLodToggler\bin\Debug\ColossalManaged.dll
+D:\Utilisateurs\maxen\Downloads\UltimateLevelOfDetail\TrueLodToggler\bin\Debug\ICities.dll
+D:\Utilisateurs\maxen\Downloads\UltimateLevelOfDetail\TrueLodToggler\bin\Debug\UnityEngine.dll
+D:\Utilisateurs\maxen\Downloads\UltimateLevelOfDetail\TrueLodToggler\obj\Debug\TrueLodT.43D88570.Up2Date
+D:\Utilisateurs\maxen\Downloads\UltimateLevelOfDetail\TrueLodToggler\obj\Debug\TrueLodToggler.dll
+D:\Utilisateurs\maxen\Downloads\UltimateLevelOfDetail\TrueLodToggler\obj\Debug\TrueLodToggler.pdb
